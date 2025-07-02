@@ -147,6 +147,8 @@ project-root/
 DB_URL=...
 API_KEY=...
 
+---
+
 ## 9. Limitations & Future Enhancements
 
 **Known Limitations:**
