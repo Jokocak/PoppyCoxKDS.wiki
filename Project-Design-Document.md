@@ -1,4 +1,4 @@
-# 📘 Project Design Document (PDD)
+# Project Design Document (PDD)
 
 _This document outlines the goals, features, architecture, and planning for the development of a full stack application._
 
