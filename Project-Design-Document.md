@@ -146,6 +146,7 @@ project-root/
 ```env
 DB_URL=...
 API_KEY=...
+```
 
 ---
 
