@@ -107,7 +107,7 @@ Explain how data moves:
   "error": "Bad Request",
   "message": "Validation failed"
 }
-
+```
 ---
 
 ## 6. Security Design
